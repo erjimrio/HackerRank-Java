@@ -1,0 +1,36 @@
+# Ignore everything by default
+*
+
+# Do not ignore the .gitignore itself
+!.gitignore
+
+# Do not ignore src folder
+!src/
+
+# Inside src, include difficulty folders
+!src/Easy/
+!src/Medium/
+!src/Hard/
+
+# Include only .java files inside difficulty folders
+!src/Easy/**/*.java
+!src/Medium/**/*.java
+!src/Hard/**/*.java
+
+# Ignore compiled files
+*.class
+
+# Ignore common output folders
+/out/
+/bin/
+
+# Ignore IDE configs
+.idea/
+*.iml
+.vscode/
+.nbproject/
+.settings/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
